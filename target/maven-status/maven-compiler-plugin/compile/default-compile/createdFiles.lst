@@ -1,0 +1,3 @@
+local/a2a/examples/A2aDemoClient.class
+local/a2a/examples/A2aDemoServer.class
+local/a2a/examples/A2aDemoServer$CountdownTask.class
