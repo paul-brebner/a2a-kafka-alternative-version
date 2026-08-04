@@ -4,7 +4,8 @@ This repo includes practical A2A protocol materials:
 
 - Intro/blog drafts and diagrams in `docs/`
 - A minimal **Clockwork Agent** demo (plain Java A2A) in `src/main/java/local/a2a/examples/`
-- **Part 6 bridge** — blog: **Quartz Chronometer Agent**; Part 8: **Atomic Timekeeper** ([`docs/SERIES-NAMING.md`](docs/SERIES-NAMING.md)) — in [`bridge/`](bridge/)
+- **Part 8 Atomic Timekeeper** — [`part8/README.md`](part8/README.md) (Kafka behind push; focused entry point)
+- **Part 6 bridge** — blog: **Quartz Chronometer Agent** ([`docs/SERIES-NAMING.md`](docs/SERIES-NAMING.md)) — in [`bridge/`](bridge/)
 
 ## The Clockwork Agent — three examples
 
@@ -28,7 +29,8 @@ Detailed docs:
 - `docs/examples/04-sdk-countdown-poll.md` — bridge Phase A (SDK + poll)
 - `docs/examples/05-sse-countdown.md` — bridge Phase B (SDK + SSE)
 - `docs/examples/06-push-webhook.md` — bridge Phase C (push webhook)
-- `docs/examples/08-kafka-task-events.md` — bridge Part 8 (Kafka task events)
+- `part8/README.md` — **Part 8 only**: Kafka task events (Atomic Timekeeper)
+- `docs/examples/08-kafka-task-events.md` — redirects to `part8/`
 - `docs/scenarios/README.md` — **roadmap**: AI agents, orchestration, live scenarios (Part 9+)
 - `docs/examples/trace.md` — Clockwork captured traces
 
@@ -69,7 +71,7 @@ cd bridge && mvn exec:java -Dexec.mainClass=local.a2a.bridge.client.PushCountdow
 cd bridge && mvn exec:java -Dexec.mainClass=local.a2a.bridge.kafka.TaskEventAuditConsumer  # Part 8
 ```
 
-**Part 8 runbook:** [`docs/examples/08-kafka-task-events.md`](docs/examples/08-kafka-task-events.md). **Next (Part 9+):** [`docs/scenarios/README.md`](docs/scenarios/README.md).
+**Part 8 runbook:** [`part8/README.md`](part8/README.md). **Next (Part 9+):** [`docs/scenarios/README.md`](docs/scenarios/README.md).
 
 ## Notes
 
