@@ -1,0 +1,12 @@
+# Copy to kafka.properties or kafka.properties.local (gitignored).
+# Local: bootstrap.servers=localhost:9092 (no SASL).
+# Managed (e.g. Instaclustr): add security.protocol, sasl.* as required.
+
+bootstrap.servers=localhost:9092
+key.serializer=org.apache.kafka.common.serialization.StringSerializer
+value.serializer=org.apache.kafka.common.serialization.StringSerializer
+max.block.ms=5000
+request.timeout.ms=3000
+
+# Optional topic override (default: a2a.task.events)
+# a2a.task.events.topic=a2a.task.events
